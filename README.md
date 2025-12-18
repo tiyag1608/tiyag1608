@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Tiya Gupta 👋
 
-<!--
-**tiyag1608/tiyag1608** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+🐍 Python Developer (Beginner–Intermediate)  
+📊 Interested in Data Handling & Automation  
 
-Here are some ideas to get you started:
+## 💡 Skills
+- Python
+- NumPy (Basics)
+- Pandas (Basics)
+- Git & GitHub
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- Python Leaderboard System
+- Fitness Progress Tracker
+- Book Management App (AppSheet)
+
+## 🌱 Currently Learning
+- Advanced Python
+- Data Analysis
+- Git Best Practices
+
+## 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/tiyagupta
